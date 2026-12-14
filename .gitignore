@@ -1,0 +1,8 @@
+# Fora do git (D-024)
+.env
+cli/colab/estado/
+cli/conteiner/estado/
+__pycache__/
+
+# Estado e registro locais (podem conter dados privados)
+cli/registro.jsonl

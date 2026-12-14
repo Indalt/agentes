@@ -1,0 +1,11 @@
+{
+  "comando": [
+    "~/.local/bin/colab.exe"
+  ],
+  "versao_fixada": "0.8.1",
+  "timeout_ocioso_s": 600,
+  "timeout_alocacao_s": 300,
+  "timeout_total_s": 86400,
+  "teto_unidades_por_execucao": 40,
+  "teto_unidades_por_projeto": 60
+}

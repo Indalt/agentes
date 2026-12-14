@@ -1,0 +1,4 @@
+{"type":"object","additionalProperties":false,
+ "required":["status","resumo","proposta","arquivos_alterados","perguntas","proximo_passo"],
+ "properties":{"status":{"enum":["ok","parcial","erro","precisa_decisao"]},"resumo":{"type":"string"},"proposta":{"type":"string"},
+ "arquivos_alterados":{"type":"array","items":{"type":"string"}},"perguntas":{"type":"array","items":{"type":"string"}},"proximo_passo":{"type":"string"}}}

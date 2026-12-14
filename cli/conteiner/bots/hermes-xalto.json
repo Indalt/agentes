@@ -1,0 +1,32 @@
+{
+  "imagem": "sha256:67f6b16f58217a74ccf920072933c59b2406c45af266ce32240f2f4ba4ef1f84",
+  "comando": [
+    "hermes",
+    "chat",
+    "--query-file",
+    "/entrada/pedido.txt",
+    "--oneshot",
+    "-Q",
+    "--provider",
+    "gemini",
+    "-m",
+    "gemini-4-hydrogen",
+    "--reasoning",
+    "xhigh",
+    "-t",
+    "file",
+    "--max-turns",
+    "6",
+    "--ignore-user-config"
+  ],
+  "rede": false,
+  "api": {
+    "modelo": "gemini-4-hydrogen",
+    "chave": "GEMINI_API_KEY_AGENTES"
+  },
+  "ambiente": {
+    "HERMES_HOME": "/home/bot/.hermes",
+    "HERMES_WRITE_SAFE_ROOT": "/saida",
+    "XDG_RUNTIME_DIR": "/tmp/xdg"
+  }
+}

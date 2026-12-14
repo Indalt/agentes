@@ -1,0 +1,38 @@
+{
+  "docker": [
+    "docker"
+  ],
+  "versao_docker_fixada": "29.10.1",
+  "usuario": "65534:65534",
+  "memoria": "2g",
+  "cpus": "2",
+  "pids": 256,
+  "tmpfs_mb": 512,
+  "cota_saida_mb": 64,
+  "timeout_total_s": 900,
+  "imagem_porteiro": "python@sha256:b47659d21a60135f52f162f9a9234784dcef99bdbaf6cd57c8486bfd0eddb29d",
+  "imagem_lean": "sha256:b84ed51a63dc2455b1cb3d0b502b27801c38495d04b9d445e357d4d98200936f",
+  "api": {
+    "teto_por_chamado_brl": 5.0,
+    "teto_total_brl": 164.0,
+    "cambio_brl_por_usd": 6.5,
+    "precos_usd_por_milhao": {
+      "gemini-3.5-flash-lite": {
+        "entrada": 0.3,
+        "saida": 2.5
+      },
+      "gemini-4-hydrogen": {
+        "entrada": 1.5,
+        "saida": 7.5
+      },
+      "gemini-4-neon": {
+        "entrada": 2.0,
+        "saida": 12.0
+      },
+      "gemini-4-carbon": {
+        "entrada": 4.0,
+        "saida": 20.0
+      }
+    }
+  }
+}
